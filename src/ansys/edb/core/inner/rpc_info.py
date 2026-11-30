@@ -244,6 +244,7 @@ rpc_information = {
     },
     "ansys.api.edb.v1.ComponentPropertyService": {
         "Clone": _RpcInfo(buffer=True, returns_future=True, write_no_cache_invalidation=True),
+        "GetComponentPropertyType": _RpcInfo(cache=True),
         "GetPackageMountingOffset": _RpcInfo(cache=True),
         "SetPackageMountingOffset": _RpcInfo(buffer=True),
         "GetPackageDef": _RpcInfo(cache=True),

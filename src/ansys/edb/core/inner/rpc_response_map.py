@@ -28,6 +28,7 @@ from ansys.api.edb.v1.bondwire_pb2 import BondwireTypeMessage
 from ansys.api.edb.v1.bondwire_pb2 import GetCrossSectionTypeMessage
 from ansys.api.edb.v1.circle_pb2 import CircleParametersMessage
 from ansys.api.edb.v1.component_model_pb2 import ComponentModelTypeMessage
+from ansys.api.edb.v1.component_property_pb2 import ComponentPropertyTypeMessage
 from ansys.api.edb.v1.component_property_pb2 import ComponentPropModelMessage
 from ansys.api.edb.v1.connectable_pb2 import LayoutObjTypeMessage
 from ansys.api.edb.v1.database_pb2 import GetVersionMessage
@@ -340,6 +341,7 @@ rpc_response_map = {
     },
     "ansys.api.edb.v1.ComponentPropertyService": {
         "Clone": EDBObjMessage,
+        "GetComponentPropertyType": ComponentPropertyTypeMessage,
         "GetPackageMountingOffset": ValueMessage,
         "SetPackageMountingOffset": Empty,
         "GetPackageDef": EDBObjMessage,

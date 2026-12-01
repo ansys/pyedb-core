@@ -12,4 +12,4 @@ dependencies:
 
 ci/cd:
 - changed-files:
-  - any-glob-to-any-file: ['.github/**/*', 'docker/**/*']
+  - any-glob-to-any-file: ['.github/**/*']

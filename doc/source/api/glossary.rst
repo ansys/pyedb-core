@@ -1,4 +1,8 @@
+.. vale off
+
 :orphan:
+
+.. vale on
 
 Glossary
 ========

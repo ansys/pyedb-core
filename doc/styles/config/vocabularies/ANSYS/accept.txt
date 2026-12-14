@@ -16,3 +16,11 @@ edb
 proto
 synopsys
 Synopsys
+(?i)airbox
+connectables
+Groisse
+HFSSExtents
+Huray
+Multizone
+padstacks
+stackups

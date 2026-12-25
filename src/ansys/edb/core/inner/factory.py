@@ -20,7 +20,7 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-"""This module allows for the creating of objects while avoid circular imports."""
+"""This module allows for the creation of objects while avoiding circular imports."""
 
 from ansys.edb.core.edb_defs import LayoutObjType
 

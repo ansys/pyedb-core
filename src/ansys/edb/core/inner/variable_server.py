@@ -32,7 +32,7 @@ from ansys.edb.core.utility.value import Value
 class VariableServer:
     """Provides a class that owns variables.
 
-    A variables can be either a database, cell, or component definition object.
+    A variable owner can be either a database, cell, or component definition object.
     """
 
     def __init__(self, variable_owner):

@@ -100,7 +100,7 @@ class EDBLogger:
     std_out_handler = None
 
     def __init__(self, level=logging.DEBUG, to_file=False, to_stdout=True, filename=FILE_NAME):
-        """Customize logger class for the EDB cclient.
+        """Customize logger class for the EDB client.
 
         Parameters
         ----------
@@ -112,7 +112,7 @@ class EDBLogger:
             Whether to output the logs to the standard output, which is the
             command line.
         filename : str, default: FILE_NAME
-            Name of the output file. The default is ``FILE_NAME, in which case
+            Name of the output file. The default is ``FILE_NAME``, in which case
             ``edb_client.log`` is used.
         """
         self.logger = logging.getLogger("edb_client")  # Creating default main logger.
@@ -151,7 +151,7 @@ class EDBLogger:
         ----------
         filename : str, default: FILE_NAME
             Name of the file where logs are recorded.
-        level : str, default: default: LOG_LEVEL
+        level : str, default: LOG_LEVEL
             Level of logging, such as ``DEBUG``.
         """
         addfile_handler(self, filename=filename, level=level, write_headers=True)
@@ -218,12 +218,12 @@ def addfile_handler(edb_logger, filename=FILE_NAME, level=LOG_LEVEL, write_heade
 
 
 def add_stdout_handler(edb_logger, level=LOG_LEVEL, write_headers=False):
-    """Add a file handler to the logger.
+    """Add a stdout handler to the logger.
 
     Parameters
     ----------
     edb_logger : EDBLogger
-        EDBLogger to add the file handler to.
+        EDBLogger to add the stdout handler to.
     level : str, default: LOG_LEVEL
         Level of log recording. The default is ``LOG_LEVEL``, in which
         case ``logging.DEBUG`` is used.

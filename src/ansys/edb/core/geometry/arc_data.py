@@ -126,7 +126,7 @@ class ArcData:
         Parameters
         ----------
         tolerance : float, default: 0.0
-           Tolearance.
+           Tolerance.
 
         Returns
         -------
@@ -141,7 +141,7 @@ class ArcData:
         Parameters
         ----------
         tolerance : float, default: 0.0
-            Tolearance.
+            Tolerance.
 
         Returns
         -------

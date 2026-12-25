@@ -192,7 +192,7 @@ class ViaLayer(StackupLayer):
         Parameters
         ----------
         oxide_lyr_idx: int
-            Index of the oxide layer to be retrieved
+            Index of the oxide layer to be modified
         thickness: :term:`ValueLike`, default: None
             Thickness of the oxide layer. If :obj:`None`, the thickness will not be set.
         material: str, default: None
